@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\HELLO-WORLD\\Software\\Projects\\Frameworks\\SardBasics\\SardBasics\\src\\SardBasics.csproj",
+      "projectUniqueName": "C:\\Users\\HELLO-WORLD\\Software\\Projects\\Frameworks+\\SardBasics\\SardBasics\\src\\SardBasics.csproj",
       "projectName": "SardBasics",
-      "projectPath": "C:\\Users\\HELLO-WORLD\\Software\\Projects\\Frameworks\\SardBasics\\SardBasics\\src\\SardBasics.csproj",
+      "projectPath": "C:\\Users\\HELLO-WORLD\\Software\\Projects\\Frameworks+\\SardBasics\\SardBasics\\src\\SardBasics.csproj",
       "packagesPath": "C:\\Users\\HELLO-WORLD\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\HELLO-WORLD\\Software\\Projects\\Frameworks\\SardBasics\\SardBasics\\src\\obj\\",
+      "outputPath": "C:\\Users\\HELLO-WORLD\\Software\\Projects\\Frameworks+\\SardBasics\\SardBasics\\src\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\HELLO-WORLD\\AppData\\Roaming\\NuGet\\NuGet.Config"

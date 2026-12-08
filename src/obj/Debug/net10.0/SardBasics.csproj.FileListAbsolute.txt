@@ -9,3 +9,15 @@ C:\Users\HELLO-WORLD\Software\Projects\Frameworks\SardBasics\SardBasics\src\obj\
 C:\Users\HELLO-WORLD\Software\Projects\Frameworks\SardBasics\SardBasics\src\obj\Debug\net10.0\refint\SardBasics.dll
 C:\Users\HELLO-WORLD\Software\Projects\Frameworks\SardBasics\SardBasics\src\obj\Debug\net10.0\SardBasics.pdb
 C:\Users\HELLO-WORLD\Software\Projects\Frameworks\SardBasics\SardBasics\src\obj\Debug\net10.0\ref\SardBasics.dll
+C:\Users\HELLO-WORLD\Software\Projects\Frameworks+\SardBasics\SardBasics\src\bin\Debug\net10.0\SardBasics.deps.json
+C:\Users\HELLO-WORLD\Software\Projects\Frameworks+\SardBasics\SardBasics\src\bin\Debug\net10.0\SardBasics.dll
+C:\Users\HELLO-WORLD\Software\Projects\Frameworks+\SardBasics\SardBasics\src\bin\Debug\net10.0\SardBasics.pdb
+C:\Users\HELLO-WORLD\Software\Projects\Frameworks+\SardBasics\SardBasics\src\obj\Debug\net10.0\SardBasics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HELLO-WORLD\Software\Projects\Frameworks+\SardBasics\SardBasics\src\obj\Debug\net10.0\SardBasics.AssemblyInfoInputs.cache
+C:\Users\HELLO-WORLD\Software\Projects\Frameworks+\SardBasics\SardBasics\src\obj\Debug\net10.0\SardBasics.AssemblyInfo.cs
+C:\Users\HELLO-WORLD\Software\Projects\Frameworks+\SardBasics\SardBasics\src\obj\Debug\net10.0\SardBasics.csproj.CoreCompileInputs.cache
+C:\Users\HELLO-WORLD\Software\Projects\Frameworks+\SardBasics\SardBasics\src\obj\Debug\net10.0\SardBasics.sourcelink.json
+C:\Users\HELLO-WORLD\Software\Projects\Frameworks+\SardBasics\SardBasics\src\obj\Debug\net10.0\SardBasics.dll
+C:\Users\HELLO-WORLD\Software\Projects\Frameworks+\SardBasics\SardBasics\src\obj\Debug\net10.0\refint\SardBasics.dll
+C:\Users\HELLO-WORLD\Software\Projects\Frameworks+\SardBasics\SardBasics\src\obj\Debug\net10.0\SardBasics.pdb
+C:\Users\HELLO-WORLD\Software\Projects\Frameworks+\SardBasics\SardBasics\src\obj\Debug\net10.0\ref\SardBasics.dll

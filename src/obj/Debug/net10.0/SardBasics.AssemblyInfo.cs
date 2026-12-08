@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SardBasics")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d86c72ba1cf7f677d5ca2dc2c5d1194b5e2f1c72")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+58008304c6a07c0193d94697efab878d37399cc7")]
 [assembly: System.Reflection.AssemblyProductAttribute("SardBasics")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SardBasics")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
